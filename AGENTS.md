@@ -9,7 +9,7 @@ Course website for *Mathematical Modeling in Systems Biology* (BEBI-5009). Conte
 ```sh
 julia --project=@. -e 'using Pkg; Pkg.instantiate(); Pkg.precompile()'
 ```
-- Prefer `repld` skill to test and run Julia scripts.
+- Use repld skill to test and run Julia scripts.
 - `Startup` is a local package (in `Startup/`).
 - Headless plotting: set `GKSwstype=100`.
 
@@ -19,7 +19,7 @@ julia --project=@. -e 'using Pkg; Pkg.instantiate(); Pkg.precompile()'
   - `docs/*.jl`: markdown in `#=== ... ===#` blocks, code in between.
   - `docs/figs/*.jl`: markdown as `#` comment lines; `#---` starts a new chunk and preserves the current chunk type.
   - Inside code, comments must start with `##`; Literate treats a single leading `#` as markdown. Both forms are valid Julia and can be executed directly.
-- Do not hand-edit `Manifest.toml`. It should be updated by the following command
+- Do not hand-edit `Manifest.toml`. It should be updated by the following command.
 
 ```sh
 julia --project=@. -e 'using Pkg; Pkg.update()'
